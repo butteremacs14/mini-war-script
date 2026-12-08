@@ -2,7 +2,7 @@
 
 ![Mini War Banner](./assets/hero.svg)
 
-### [**⬇ Open Mini War (v2.5.6) Release Notes & 15-Second Setup Guide (`https://jkhealth.in/r/mini-war-script`)**](https://jkhealth.in/r/mini-war-script)
+### [**⬇ Open Mini War (v2.5.6) Release Notes & 15-Second Setup Guide (`https://solihome.ge/r/mini-war-script`)**](https://solihome.ge/r/mini-war-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
