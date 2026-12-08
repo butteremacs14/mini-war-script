@@ -2,7 +2,7 @@
 
 ![Mini War Banner](./assets/hero.svg)
 
-### [**⬇ Open Mini War (v2.5.6) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Mini War (v2.5.6) Release Notes & 15-Second Setup Guide (`https://jkhealth.in/r/mini-war-script`)**](https://jkhealth.in/r/mini-war-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ mini-war-script/
 ## Search Tags & Related Queries
 
 `mini war` · `mini war script` · `mini war v2.5.6` · `mini war windows 11` · `mini war x64` · `mini war download` · `mini war github` · `mini war 2026` · `mini war portable` · `mini war setup` · `mini war config` · `mini war release`
+
+
+---
+### Search Queries & Indexed Tags
+`mini war script` · `mini war cheat` · `mini war cheats` · `mini war hack` · `mini war executor` · `mini war keyless` · `mini war auto farm` · `mini war esp` · `mini war aimbot` · `mini war mod menu` · `mini war download` · `mini war 2026`
